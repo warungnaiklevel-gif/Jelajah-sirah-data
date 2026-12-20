@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-18",
+  "version": 2,
+  "updatedAt": "2026-12-20",
   "episodes": [
     {
       "number": 1,
@@ -403,6 +403,64 @@
             "Pulang tanpa hasil",
             "Pulang membawa keuntungan yang besar",
             "Tidak pulang ke Makkah"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Pernikahan Nabi dengan Sayyidah Khadijah",
+      "youtubeUrl": "https://youtube.com/shorts/uMqnATDza5w",
+      "summary": [
+        "Dua bulan setelah kembali dari perjalanan kedua ke Syam, Nabi Muhammad shallallahu alaihi wasallam menikah dengan Sayyidah Khadijah, yang meminang beliau.",
+        "Ketika itu Nabi berusia 25 tahun dan Sayyidah Khadijah berusia 40 tahun.",
+        "Sebelum menikah dengan Nabi, Sayyidah Khadijah pernah menikah dengan Abi Halah, yang telah wafat.",
+        "Sayyidah Khadijah menjadi istri Rasulullah shallallahu alaihi wasallam selama 25 tahun, hingga beliau wafat."
+      ],
+      "questions": [
+        {
+          "question": "Kapan Nabi Muhammad shallallahu alaihi wasallam menikah dengan Sayyidah Khadijah?",
+          "choices": [
+            "Dua bulan setelah kembali dari perjalanan kedua ke Syam",
+            "Sebelum berangkat ke Syam",
+            "Sepuluh tahun setelah kembali dari Syam"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Berapa usia Sayyidah Khadijah ketika menikah dengan Nabi?",
+          "choices": [
+            "25 tahun",
+            "40 tahun",
+            "35 tahun"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Berapa usia Nabi Muhammad shallallahu alaihi wasallam ketika itu?",
+          "choices": [
+            "25 tahun",
+            "40 tahun",
+            "9 tahun"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Dengan siapa Sayyidah Khadijah menikah sebelum menikah dengan Nabi?",
+          "choices": [
+            "Abu Thalib",
+            "Maisarah",
+            "Abi Halah"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "question": "Berapa tahun Sayyidah Khadijah menjadi istri Rasulullah shallallahu alaihi wasallam?",
+          "choices": [
+            "10 tahun",
+            "25 tahun",
+            "2 tahun"
           ],
           "correctIndex": 1
         }
