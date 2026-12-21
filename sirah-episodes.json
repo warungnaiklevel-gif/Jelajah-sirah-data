@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-20",
+  "version": 3,
+  "updatedAt": "2026-12-21",
   "episodes": [
     {
       "number": 1,
@@ -463,6 +463,64 @@
             "2 tahun"
           ],
           "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Keputusan Nabi tentang Peletakan Hajar Aswad",
+      "youtubeUrl": "https://youtube.com/shorts/L-LUa_XiHfY",
+      "summary": [
+        "Ketika Nabi berusia 35 tahun, kaum Quraisy meruntuhkan Ka'bah dan memperbarui bangunannya.",
+        "Nabi ikut membantu mengangkat batu bersama para pemuka Quraisy, dan pamannya Abbas bersama beliau.",
+        "Kaum Quraisy berselisih tentang siapa yang meletakkan Hajar Aswad, lalu sepakat orang pertama yang masuk Masjidil Haram yang berhak — ternyata Rasulullah, dan mereka berkata ridha kepada Al-Amin.",
+        "Nabi meletakkan Hajar Aswad di kain selendang, para pemuka mengangkat ujungnya bersama-sama, lalu Nabi meletakkannya dengan tangan beliau sendiri sehingga perselisihan hilang."
+      ],
+      "questions": [
+        {
+          "question": "Berapa usia Nabi ketika kaum Quraisy memperbarui bangunan Ka'bah?",
+          "choices": [
+            "25 tahun",
+            "35 tahun",
+            "40 tahun"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Apa yang dilakukan Nabi dalam pembangunan Ka'bah itu?",
+          "choices": [
+            "Ikut mengangkat batu bersama para pemuka Quraisy",
+            "Hanya menonton dari jauh",
+            "Pergi ke Syam"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Tentang apa kaum Quraisy berselisih?",
+          "choices": [
+            "Siapa yang meletakkan Hajar Aswad di tempatnya",
+            "Warna kain Ka'bah",
+            "Tinggi pintu Ka'bah"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Siapa orang pertama yang masuk Masjidil Haram?",
+          "choices": [
+            "Abu Thalib",
+            "Rasulullah shallallahu alaihi wasallam",
+            "Abbas"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "question": "Bagaimana Nabi memutuskan perselisihan itu?",
+          "choices": [
+            "Batu diletakkan di kain selendang, diangkat bersama, lalu Nabi meletakkannya dengan tangan beliau",
+            "Batu dibiarkan di tanah",
+            "Satu kabilah saja yang mengangkat batu"
+          ],
+          "correctIndex": 0
         }
       ]
     }
