@@ -1,528 +1,586 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-21",
-  "episodes": [
+ "version": 4,
+ "updatedAt": "2026-12-22",
+ "episodes": [
+  {
+   "number": 1,
+   "title": "Penghulu Kita, Muhammad",
+   "youtubeUrl": "https://www.youtube.com/shorts/Onbd9IWTEig",
+   "summary": [
+    "Penghulu kita adalah Nabi Muhammad shallallahu alaihi wasallam, utusan Allah kepada seluruh manusia.",
+    "Beliau adalah penutup para nabi dan imam bagi para rasul.",
+    "Beliau membawa agama Islam.",
+    "Beliau berasal dari keturunan Quraisy, dan nasab beliau bersambung kepada Nabi Ismail putra Nabi Ibrahim alaihimas salam."
+   ],
+   "questions": [
     {
-      "number": 1,
-      "title": "Penghulu Kita, Muhammad",
-      "youtubeUrl": "https://www.youtube.com/shorts/Onbd9IWTEig",
-      "summary": [
-        "Penghulu kita adalah Nabi Muhammad shallallahu alaihi wasallam, utusan Allah kepada seluruh manusia.",
-        "Beliau adalah penutup para nabi dan imam bagi para rasul.",
-        "Beliau membawa agama Islam.",
-        "Beliau berasal dari keturunan Quraisy, dan nasab beliau bersambung kepada Nabi Ismail putra Nabi Ibrahim alaihimas salam."
-      ],
-      "questions": [
-        {
-          "question": "Siapa penghulu kita?",
-          "choices": [
-            "Nabi Muhammad shallallahu alaihi wasallam",
-            "Nabi Musa alaihissalam",
-            "Nabi Isa alaihissalam"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Nabi Muhammad shallallahu alaihi wasallam diutus kepada siapa?",
-          "choices": [
-            "Satu keluarga saja",
-            "Seluruh manusia",
-            "Satu kota saja"
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Agama apa yang dibawa Nabi Muhammad shallallahu alaihi wasallam?",
-          "choices": [
-            "Agama Islam",
-            "Agama nenek moyang Quraisy",
-            "Tidak membawa agama"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Dari keturunan suku apa Nabi Muhammad shallallahu alaihi wasallam?",
-          "choices": [
-            "Bani Israil",
-            "Suku Quraisy",
-            "Suku Aus"
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Nasab Nabi Muhammad shallallahu alaihi wasallam bersambung kepada siapa?",
-          "choices": [
-            "Nabi Ismail putra Nabi Ibrahim",
-            "Fir'aun",
-            "Raja Habasyah"
-          ],
-          "correctIndex": 0
-        }
-      ]
+     "question": "Siapa penghulu kita?",
+     "choices": [
+      "Nabi Muhammad shallallahu alaihi wasallam",
+      "Nabi Musa alaihissalam",
+      "Nabi Isa alaihissalam"
+     ],
+     "correctIndex": 0
     },
     {
-      "number": 2,
-      "title": "Nasab Beliau dan Wafat Ayah Beliau",
-      "youtubeUrl": "https://youtube.com/shorts/61SpS-fr8NE",
-      "summary": [
-        "Ayah beliau bernama Abdullah bin Abdul Muththalib, dari Bani Hasyim, suku Quraisy.",
-        "Ibu beliau bernama Aminah binti Wahb, dari Bani Zuhrah, juga suku Quraisy.",
-        "Nasab ayah dan ibu beliau bertemu pada datuk yang kelima, yaitu Kilab.",
-        "Abdullah wafat pada usia 18 tahun ketika Nabi masih dalam kandungan ibundanya; beliau dimakamkan di Madinah dan tidak meninggalkan harta untuk putranya."
-      ],
-      "questions": [
-        {
-          "question": "Siapa nama ayah Nabi Muhammad shallallahu alaihi wasallam?",
-          "choices": [
-            "Abu Thalib",
-            "Abdullah bin Abdul Muththalib",
-            "Abdul Muththalib"
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Siapa nama ibu Nabi Muhammad shallallahu alaihi wasallam?",
-          "choices": [
-            "Halimah as-Sa'diyah",
-            "Khadijah binti Khuwailid",
-            "Aminah binti Wahb"
-          ],
-          "correctIndex": 2
-        },
-        {
-          "question": "Nasab ayah dan ibu beliau bertemu pada datuk yang keberapa?",
-          "choices": [
-            "Datuk yang kelima, yaitu Kilab",
-            "Datuk yang pertama",
-            "Datuk yang kesepuluh"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Kapan ayah beliau wafat?",
-          "choices": [
-            "Setelah Nabi berusia enam tahun",
-            "Ketika Nabi masih dalam kandungan ibundanya",
-            "Setelah Nabi menjadi rasul"
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Di mana ayah beliau dimakamkan?",
-          "choices": [
-            "Di Makkah",
-            "Di Abwa'",
-            "Di Madinah"
-          ],
-          "correctIndex": 2
-        }
-      ]
+     "question": "Nabi Muhammad shallallahu alaihi wasallam diutus kepada siapa?",
+     "choices": [
+      "Satu keluarga saja",
+      "Seluruh manusia",
+      "Satu kota saja"
+     ],
+     "correctIndex": 1
     },
     {
-      "number": 3,
-      "title": "Kelahiran dan Penyusuan Nabi",
-      "youtubeUrl": "https://youtube.com/shorts/0hXn_vuSIWI",
-      "summary": [
-        "Nabi Muhammad shallallahu alaihi wasallam lahir di Makkah pada hari Senin, 12 Rabiul Awal, Tahun Gajah.",
-        "Disebut Tahun Gajah karena raja Habasyah mengirim pasukan bergajah ke Makkah untuk menghancurkan Ka'bah, dan Allah membinasakan pasukan itu.",
-        "Setelah ibundanya, beliau disusui oleh Tsuwaibah al-Aslamiyah.",
-        "Kemudian beliau disusui oleh Halimah as-Sa'diyah sampai usia empat tahun."
-      ],
-      "questions": [
-        {
-          "question": "Kapan Nabi Muhammad shallallahu alaihi wasallam lahir?",
-          "choices": [
-            "Hari Senin, 12 Rabiul Awal, Tahun Gajah",
-            "Hari Jumat, 1 Muharram",
-            "Hari Senin, 12 Ramadhan"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Di mana beliau dilahirkan?",
-          "choices": [
-            "Di Madinah",
-            "Di Makkah",
-            "Di Syam"
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Mengapa tahun kelahiran beliau disebut Tahun Gajah?",
-          "choices": [
-            "Karena banyak gajah dipelihara di Makkah",
-            "Karena Nabi lahir di dekat gajah",
-            "Karena pasukan bergajah datang untuk menghancurkan Ka'bah"
-          ],
-          "correctIndex": 2
-        },
-        {
-          "question": "Siapa yang menyusui beliau sesudah ibundanya?",
-          "choices": [
-            "Tsuwaibah al-Aslamiyah",
-            "Ummu Aiman",
-            "Aminah binti Wahb"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Sampai usia berapa beliau bersama Halimah as-Sa'diyah?",
-          "choices": [
-            "Dua tahun",
-            "Empat tahun",
-            "Delapan tahun"
-          ],
-          "correctIndex": 1
-        }
-      ]
+     "question": "Agama apa yang dibawa Nabi Muhammad shallallahu alaihi wasallam?",
+     "choices": [
+      "Agama Islam",
+      "Agama nenek moyang Quraisy",
+      "Tidak membawa agama"
+     ],
+     "correctIndex": 0
     },
     {
-      "number": 4,
-      "title": "Wafatnya Ibu Nabi dan yang Mengasuh Beliau",
-      "youtubeUrl": "https://youtube.com/shorts/tvUsOI5eZ_g",
-      "summary": [
-        "Ketika Nabi berusia enam tahun, ibunda beliau wafat.",
-        "Ibunda beliau pergi ke Madinah untuk berziarah ke makam ayah Nabi, bersama kakek beliau, Abdul Muthallib.",
-        "Dalam perjalanan kembali dari Madinah, ibunda beliau wafat dan dimakamkan di Abwa', desa di antara Makkah dan Madinah.",
-        "Setelah itu, Nabi diasuh oleh Ummu Aiman, pelayan ayah beliau."
-      ],
-      "questions": [
-        {
-          "question": "Berapa usia Nabi ketika ibunda beliau wafat?",
-          "choices": [
-            "Empat tahun",
-            "Enam tahun",
-            "Delapan tahun"
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Untuk apa ibunda beliau pergi ke Madinah?",
-          "choices": [
-            "Berziarah ke makam ayah Nabi",
-            "Berdagang",
-            "Mencari pengasuh"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Bersama siapa ibunda beliau pergi ke Madinah?",
-          "choices": [
-            "Abu Thalib",
-            "Maisarah",
-            "Abdul Muthallib"
-          ],
-          "correctIndex": 2
-        },
-        {
-          "question": "Di mana ibunda beliau dimakamkan?",
-          "choices": [
-            "Di Abwa'",
-            "Di Madinah",
-            "Di Makkah"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Siapa yang mengasuh Nabi setelah ibunda beliau wafat?",
-          "choices": [
-            "Halimah as-Sa'diyah",
-            "Ummu Aiman",
-            "Tsuwaibah al-Aslamiyah"
-          ],
-          "correctIndex": 1
-        }
-      ]
+     "question": "Dari keturunan suku apa Nabi Muhammad shallallahu alaihi wasallam?",
+     "choices": [
+      "Bani Israil",
+      "Suku Quraisy",
+      "Suku Aus"
+     ],
+     "correctIndex": 1
     },
     {
-      "number": 5,
-      "title": "Pendidikan Nabi dan Kewafatan Datuk Beliau",
-      "youtubeUrl": "https://youtube.com/shorts/HG-MqsoWYUg",
-      "summary": [
-        "Setelah ibunda beliau wafat, Nabi dididik oleh datuk beliau, Abdul Muthallib, yang sangat mencintai beliau melebihi cintanya kepada anak-anaknya sendiri.",
-        "Ketika Nabi berusia delapan tahun, datuk beliau wafat.",
-        "Pengasuhan beliau lalu ditanggung oleh pamannya, Abu Thalib; Abu Thalib orang yang miskin, lalu Allah meluaskan rezekinya.",
-        "Dalam asuhan pamannya, Nabi merasa cukup dengan apa yang Allah bagikan; inilah sifat qana'ah."
-      ],
-      "questions": [
-        {
-          "question": "Siapa yang mendidik Nabi setelah ibunda beliau wafat?",
-          "choices": [
-            "Datuk beliau, Abdul Muthallib",
-            "Pendeta Bukhaira",
-            "Maisarah"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Berapa usia Nabi ketika datuk beliau wafat?",
-          "choices": [
-            "Enam tahun",
-            "Delapan tahun",
-            "Dua puluh lima tahun"
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Siapa yang menanggung pengasuhan Nabi setelah datuk beliau wafat?",
-          "choices": [
-            "Abdullah",
-            "Kilab",
-            "Pamannya, Abu Thalib"
-          ],
-          "correctIndex": 2
-        },
-        {
-          "question": "Bagaimana keadaan Abu Thalib, lalu apa yang Allah lakukan?",
-          "choices": [
-            "Ia miskin, lalu Allah meluaskan rezekinya",
-            "Ia kaya raya sejak awal",
-            "Ia pergi meninggalkan Makkah"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Apa arti sifat qana'ah pada episode ini?",
-          "choices": [
-            "Merasa cukup dengan pemberian Allah",
-            "Selalu meminta lebih",
-            "Tidak mau bekerja"
-          ],
-          "correctIndex": 0
-        }
-      ]
-    },
-    {
-      "number": 6,
-      "title": "Nabi Menggembala Kambing dan Perjalanan Pertama ke Syam",
-      "youtubeUrl": "https://youtube.com/shorts/Amf1Frtitxo",
-      "summary": [
-        "Waktu kecil, Nabi Muhammad shallallahu alaihi wasallam menggembalakan kambing milik orang-orang Makkah.",
-        "Beliau pergi ke negeri Syam bersama pamannya, Abu Thalib.",
-        "Di Bushra, pendeta Bukhaira mengenali tanda-tanda kenabian beliau dari kitab-kitab ahli kitab.",
-        "Pendeta Bukhaira berpesan agar Abu Thalib menjaga beliau."
-      ],
-      "questions": [
-        {
-          "question": "Apa pekerjaan Nabi waktu kecil?",
-          "choices": [
-            "Menggembalakan kambing",
-            "Menjaga Ka'bah",
-            "Membuat pedang"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Kambing milik siapa yang beliau gembalakan?",
-          "choices": [
-            "Milik Sayyidah Khadijah",
-            "Milik orang-orang Makkah",
-            "Milik raja Habasyah"
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Bersama siapa Nabi pergi ke negeri Syam?",
-          "choices": [
-            "Maisarah",
-            "Ummu Aiman",
-            "Pamannya, Abu Thalib"
-          ],
-          "correctIndex": 2
-        },
-        {
-          "question": "Siapa pendeta di Bushra yang mengenali tanda-tanda kenabian beliau?",
-          "choices": [
-            "Pendeta Bukhaira",
-            "Pendeta dari Madinah",
-            "Tidak ada pendeta"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Apa pesan pendeta Bukhaira kepada Abu Thalib?",
-          "choices": [
-            "Agar segera berdagang",
-            "Agar menjaga Nabi",
-            "Agar tinggal di Bushra"
-          ],
-          "correctIndex": 1
-        }
-      ]
-    },
-    {
-      "number": 7,
-      "title": "Perjalanan Nabi yang Kedua Kalinya ke Syam",
-      "youtubeUrl": "https://youtube.com/shorts/1VHhF24xJVE",
-      "summary": [
-        "Ketika berusia 25 tahun, Nabi pergi ke Syam untuk kedua kalinya membawa dagangan Sayyidah Khadijah.",
-        "Sayyidah Khadijah memilih beliau karena kejujuran, amanah, dan akhlak mulia beliau.",
-        "Dalam perjalanan ini beliau ditemani oleh Maisarah.",
-        "Nabi pulang membawa keuntungan yang besar."
-      ],
-      "questions": [
-        {
-          "question": "Berapa usia Nabi pada perjalanan kedua ke Syam?",
-          "choices": [
-            "Delapan tahun",
-            "Dua puluh lima tahun",
-            "Empat puluh tahun"
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Dagangan siapa yang beliau bawa ke Syam?",
-          "choices": [
-            "Dagangan Abu Thalib",
-            "Dagangan orang Makkah",
-            "Dagangan Sayyidah Khadijah"
-          ],
-          "correctIndex": 2
-        },
-        {
-          "question": "Mengapa Sayyidah Khadijah memilih beliau?",
-          "choices": [
-            "Karena kejujuran, amanah, dan akhlak mulia beliau",
-            "Karena beliau paling kaya",
-            "Karena beliau paling tua"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Siapa yang menemani beliau dalam perjalanan ini?",
-          "choices": [
-            "Ummu Aiman",
-            "Maisarah",
-            "Pendeta Bukhaira"
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Bagaimana hasil perjalanan beliau?",
-          "choices": [
-            "Pulang tanpa hasil",
-            "Pulang membawa keuntungan yang besar",
-            "Tidak pulang ke Makkah"
-          ],
-          "correctIndex": 1
-        }
-      ]
-    },
-    {
-      "number": 8,
-      "title": "Pernikahan Nabi dengan Sayyidah Khadijah",
-      "youtubeUrl": "https://youtube.com/shorts/uMqnATDza5w",
-      "summary": [
-        "Dua bulan setelah kembali dari perjalanan kedua ke Syam, Nabi Muhammad shallallahu alaihi wasallam menikah dengan Sayyidah Khadijah, yang meminang beliau.",
-        "Ketika itu Nabi berusia 25 tahun dan Sayyidah Khadijah berusia 40 tahun.",
-        "Sebelum menikah dengan Nabi, Sayyidah Khadijah pernah menikah dengan Abi Halah, yang telah wafat.",
-        "Sayyidah Khadijah menjadi istri Rasulullah shallallahu alaihi wasallam selama 25 tahun, hingga beliau wafat."
-      ],
-      "questions": [
-        {
-          "question": "Kapan Nabi Muhammad shallallahu alaihi wasallam menikah dengan Sayyidah Khadijah?",
-          "choices": [
-            "Dua bulan setelah kembali dari perjalanan kedua ke Syam",
-            "Sebelum berangkat ke Syam",
-            "Sepuluh tahun setelah kembali dari Syam"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Berapa usia Sayyidah Khadijah ketika menikah dengan Nabi?",
-          "choices": [
-            "25 tahun",
-            "40 tahun",
-            "35 tahun"
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Berapa usia Nabi Muhammad shallallahu alaihi wasallam ketika itu?",
-          "choices": [
-            "25 tahun",
-            "40 tahun",
-            "9 tahun"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Dengan siapa Sayyidah Khadijah menikah sebelum menikah dengan Nabi?",
-          "choices": [
-            "Abu Thalib",
-            "Maisarah",
-            "Abi Halah"
-          ],
-          "correctIndex": 2
-        },
-        {
-          "question": "Berapa tahun Sayyidah Khadijah menjadi istri Rasulullah shallallahu alaihi wasallam?",
-          "choices": [
-            "10 tahun",
-            "25 tahun",
-            "2 tahun"
-          ],
-          "correctIndex": 1
-        }
-      ]
-    },
-    {
-      "number": 9,
-      "title": "Keputusan Nabi tentang Peletakan Hajar Aswad",
-      "youtubeUrl": "https://youtube.com/shorts/L-LUa_XiHfY",
-      "summary": [
-        "Ketika Nabi berusia 35 tahun, kaum Quraisy meruntuhkan Ka'bah dan memperbarui bangunannya.",
-        "Nabi ikut membantu mengangkat batu bersama para pemuka Quraisy, dan pamannya Abbas bersama beliau.",
-        "Kaum Quraisy berselisih tentang siapa yang meletakkan Hajar Aswad, lalu sepakat orang pertama yang masuk Masjidil Haram yang berhak — ternyata Rasulullah, dan mereka berkata ridha kepada Al-Amin.",
-        "Nabi meletakkan Hajar Aswad di kain selendang, para pemuka mengangkat ujungnya bersama-sama, lalu Nabi meletakkannya dengan tangan beliau sendiri sehingga perselisihan hilang."
-      ],
-      "questions": [
-        {
-          "question": "Berapa usia Nabi ketika kaum Quraisy memperbarui bangunan Ka'bah?",
-          "choices": [
-            "25 tahun",
-            "35 tahun",
-            "40 tahun"
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Apa yang dilakukan Nabi dalam pembangunan Ka'bah itu?",
-          "choices": [
-            "Ikut mengangkat batu bersama para pemuka Quraisy",
-            "Hanya menonton dari jauh",
-            "Pergi ke Syam"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Tentang apa kaum Quraisy berselisih?",
-          "choices": [
-            "Siapa yang meletakkan Hajar Aswad di tempatnya",
-            "Warna kain Ka'bah",
-            "Tinggi pintu Ka'bah"
-          ],
-          "correctIndex": 0
-        },
-        {
-          "question": "Siapa orang pertama yang masuk Masjidil Haram?",
-          "choices": [
-            "Abu Thalib",
-            "Rasulullah shallallahu alaihi wasallam",
-            "Abbas"
-          ],
-          "correctIndex": 1
-        },
-        {
-          "question": "Bagaimana Nabi memutuskan perselisihan itu?",
-          "choices": [
-            "Batu diletakkan di kain selendang, diangkat bersama, lalu Nabi meletakkannya dengan tangan beliau",
-            "Batu dibiarkan di tanah",
-            "Satu kabilah saja yang mengangkat batu"
-          ],
-          "correctIndex": 0
-        }
-      ]
+     "question": "Nasab Nabi Muhammad shallallahu alaihi wasallam bersambung kepada siapa?",
+     "choices": [
+      "Nabi Ismail putra Nabi Ibrahim",
+      "Fir'aun",
+      "Raja Habasyah"
+     ],
+     "correctIndex": 0
     }
-  ]
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Nasab Beliau dan Wafat Ayah Beliau",
+   "youtubeUrl": "https://youtube.com/shorts/61SpS-fr8NE",
+   "summary": [
+    "Ayah beliau bernama Abdullah bin Abdul Muththalib, dari Bani Hasyim, suku Quraisy.",
+    "Ibu beliau bernama Aminah binti Wahb, dari Bani Zuhrah, juga suku Quraisy.",
+    "Nasab ayah dan ibu beliau bertemu pada datuk yang kelima, yaitu Kilab.",
+    "Abdullah wafat pada usia 18 tahun ketika Nabi masih dalam kandungan ibundanya; beliau dimakamkan di Madinah dan tidak meninggalkan harta untuk putranya."
+   ],
+   "questions": [
+    {
+     "question": "Siapa nama ayah Nabi Muhammad shallallahu alaihi wasallam?",
+     "choices": [
+      "Abu Thalib",
+      "Abdullah bin Abdul Muththalib",
+      "Abdul Muththalib"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Siapa nama ibu Nabi Muhammad shallallahu alaihi wasallam?",
+     "choices": [
+      "Halimah as-Sa'diyah",
+      "Khadijah binti Khuwailid",
+      "Aminah binti Wahb"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Nasab ayah dan ibu beliau bertemu pada datuk yang keberapa?",
+     "choices": [
+      "Datuk yang kelima, yaitu Kilab",
+      "Datuk yang pertama",
+      "Datuk yang kesepuluh"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Kapan ayah beliau wafat?",
+     "choices": [
+      "Setelah Nabi berusia enam tahun",
+      "Ketika Nabi masih dalam kandungan ibundanya",
+      "Setelah Nabi menjadi rasul"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Di mana ayah beliau dimakamkan?",
+     "choices": [
+      "Di Makkah",
+      "Di Abwa'",
+      "Di Madinah"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Kelahiran dan Penyusuan Nabi",
+   "youtubeUrl": "https://youtube.com/shorts/0hXn_vuSIWI",
+   "summary": [
+    "Nabi Muhammad shallallahu alaihi wasallam lahir di Makkah pada hari Senin, 12 Rabiul Awal, Tahun Gajah.",
+    "Disebut Tahun Gajah karena raja Habasyah mengirim pasukan bergajah ke Makkah untuk menghancurkan Ka'bah, dan Allah membinasakan pasukan itu.",
+    "Setelah ibundanya, beliau disusui oleh Tsuwaibah al-Aslamiyah.",
+    "Kemudian beliau disusui oleh Halimah as-Sa'diyah sampai usia empat tahun."
+   ],
+   "questions": [
+    {
+     "question": "Kapan Nabi Muhammad shallallahu alaihi wasallam lahir?",
+     "choices": [
+      "Hari Senin, 12 Rabiul Awal, Tahun Gajah",
+      "Hari Jumat, 1 Muharram",
+      "Hari Senin, 12 Ramadhan"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Di mana beliau dilahirkan?",
+     "choices": [
+      "Di Madinah",
+      "Di Makkah",
+      "Di Syam"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Mengapa tahun kelahiran beliau disebut Tahun Gajah?",
+     "choices": [
+      "Karena banyak gajah dipelihara di Makkah",
+      "Karena Nabi lahir di dekat gajah",
+      "Karena pasukan bergajah datang untuk menghancurkan Ka'bah"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Siapa yang menyusui beliau sesudah ibundanya?",
+     "choices": [
+      "Tsuwaibah al-Aslamiyah",
+      "Ummu Aiman",
+      "Aminah binti Wahb"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Sampai usia berapa beliau bersama Halimah as-Sa'diyah?",
+     "choices": [
+      "Dua tahun",
+      "Empat tahun",
+      "Delapan tahun"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Wafatnya Ibu Nabi dan yang Mengasuh Beliau",
+   "youtubeUrl": "https://youtube.com/shorts/tvUsOI5eZ_g",
+   "summary": [
+    "Ketika Nabi berusia enam tahun, ibunda beliau wafat.",
+    "Ibunda beliau pergi ke Madinah untuk berziarah ke makam ayah Nabi, bersama kakek beliau, Abdul Muthallib.",
+    "Dalam perjalanan kembali dari Madinah, ibunda beliau wafat dan dimakamkan di Abwa', desa di antara Makkah dan Madinah.",
+    "Setelah itu, Nabi diasuh oleh Ummu Aiman, pelayan ayah beliau."
+   ],
+   "questions": [
+    {
+     "question": "Berapa usia Nabi ketika ibunda beliau wafat?",
+     "choices": [
+      "Empat tahun",
+      "Enam tahun",
+      "Delapan tahun"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Untuk apa ibunda beliau pergi ke Madinah?",
+     "choices": [
+      "Berziarah ke makam ayah Nabi",
+      "Berdagang",
+      "Mencari pengasuh"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Bersama siapa ibunda beliau pergi ke Madinah?",
+     "choices": [
+      "Abu Thalib",
+      "Maisarah",
+      "Abdul Muthallib"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Di mana ibunda beliau dimakamkan?",
+     "choices": [
+      "Di Abwa'",
+      "Di Madinah",
+      "Di Makkah"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Siapa yang mengasuh Nabi setelah ibunda beliau wafat?",
+     "choices": [
+      "Halimah as-Sa'diyah",
+      "Ummu Aiman",
+      "Tsuwaibah al-Aslamiyah"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "Pendidikan Nabi dan Kewafatan Datuk Beliau",
+   "youtubeUrl": "https://youtube.com/shorts/HG-MqsoWYUg",
+   "summary": [
+    "Setelah ibunda beliau wafat, Nabi dididik oleh datuk beliau, Abdul Muthallib, yang sangat mencintai beliau melebihi cintanya kepada anak-anaknya sendiri.",
+    "Ketika Nabi berusia delapan tahun, datuk beliau wafat.",
+    "Pengasuhan beliau lalu ditanggung oleh pamannya, Abu Thalib; Abu Thalib orang yang miskin, lalu Allah meluaskan rezekinya.",
+    "Dalam asuhan pamannya, Nabi merasa cukup dengan apa yang Allah bagikan; inilah sifat qana'ah."
+   ],
+   "questions": [
+    {
+     "question": "Siapa yang mendidik Nabi setelah ibunda beliau wafat?",
+     "choices": [
+      "Datuk beliau, Abdul Muthallib",
+      "Pendeta Bukhaira",
+      "Maisarah"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Berapa usia Nabi ketika datuk beliau wafat?",
+     "choices": [
+      "Enam tahun",
+      "Delapan tahun",
+      "Dua puluh lima tahun"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Siapa yang menanggung pengasuhan Nabi setelah datuk beliau wafat?",
+     "choices": [
+      "Abdullah",
+      "Kilab",
+      "Pamannya, Abu Thalib"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Bagaimana keadaan Abu Thalib, lalu apa yang Allah lakukan?",
+     "choices": [
+      "Ia miskin, lalu Allah meluaskan rezekinya",
+      "Ia kaya raya sejak awal",
+      "Ia pergi meninggalkan Makkah"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Apa arti sifat qana'ah pada episode ini?",
+     "choices": [
+      "Merasa cukup dengan pemberian Allah",
+      "Selalu meminta lebih",
+      "Tidak mau bekerja"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "Nabi Menggembala Kambing dan Perjalanan Pertama ke Syam",
+   "youtubeUrl": "https://youtube.com/shorts/Amf1Frtitxo",
+   "summary": [
+    "Waktu kecil, Nabi Muhammad shallallahu alaihi wasallam menggembalakan kambing milik orang-orang Makkah.",
+    "Beliau pergi ke negeri Syam bersama pamannya, Abu Thalib.",
+    "Di Bushra, pendeta Bukhaira mengenali tanda-tanda kenabian beliau dari kitab-kitab ahli kitab.",
+    "Pendeta Bukhaira berpesan agar Abu Thalib menjaga beliau."
+   ],
+   "questions": [
+    {
+     "question": "Apa pekerjaan Nabi waktu kecil?",
+     "choices": [
+      "Menggembalakan kambing",
+      "Menjaga Ka'bah",
+      "Membuat pedang"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Kambing milik siapa yang beliau gembalakan?",
+     "choices": [
+      "Milik Sayyidah Khadijah",
+      "Milik orang-orang Makkah",
+      "Milik raja Habasyah"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Bersama siapa Nabi pergi ke negeri Syam?",
+     "choices": [
+      "Maisarah",
+      "Ummu Aiman",
+      "Pamannya, Abu Thalib"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Siapa pendeta di Bushra yang mengenali tanda-tanda kenabian beliau?",
+     "choices": [
+      "Pendeta Bukhaira",
+      "Pendeta dari Madinah",
+      "Tidak ada pendeta"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Apa pesan pendeta Bukhaira kepada Abu Thalib?",
+     "choices": [
+      "Agar segera berdagang",
+      "Agar menjaga Nabi",
+      "Agar tinggal di Bushra"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "Perjalanan Nabi yang Kedua Kalinya ke Syam",
+   "youtubeUrl": "https://youtube.com/shorts/1VHhF24xJVE",
+   "summary": [
+    "Ketika berusia 25 tahun, Nabi pergi ke Syam untuk kedua kalinya membawa dagangan Sayyidah Khadijah.",
+    "Sayyidah Khadijah memilih beliau karena kejujuran, amanah, dan akhlak mulia beliau.",
+    "Dalam perjalanan ini beliau ditemani oleh Maisarah.",
+    "Nabi pulang membawa keuntungan yang besar."
+   ],
+   "questions": [
+    {
+     "question": "Berapa usia Nabi pada perjalanan kedua ke Syam?",
+     "choices": [
+      "Delapan tahun",
+      "Dua puluh lima tahun",
+      "Empat puluh tahun"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Dagangan siapa yang beliau bawa ke Syam?",
+     "choices": [
+      "Dagangan Abu Thalib",
+      "Dagangan orang Makkah",
+      "Dagangan Sayyidah Khadijah"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Mengapa Sayyidah Khadijah memilih beliau?",
+     "choices": [
+      "Karena kejujuran, amanah, dan akhlak mulia beliau",
+      "Karena beliau paling kaya",
+      "Karena beliau paling tua"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Siapa yang menemani beliau dalam perjalanan ini?",
+     "choices": [
+      "Ummu Aiman",
+      "Maisarah",
+      "Pendeta Bukhaira"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Bagaimana hasil perjalanan beliau?",
+     "choices": [
+      "Pulang tanpa hasil",
+      "Pulang membawa keuntungan yang besar",
+      "Tidak pulang ke Makkah"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "Pernikahan Nabi dengan Sayyidah Khadijah",
+   "youtubeUrl": "https://youtube.com/shorts/uMqnATDza5w",
+   "summary": [
+    "Dua bulan setelah kembali dari perjalanan kedua ke Syam, Nabi Muhammad shallallahu alaihi wasallam menikah dengan Sayyidah Khadijah, yang meminang beliau.",
+    "Ketika itu Nabi berusia 25 tahun dan Sayyidah Khadijah berusia 40 tahun.",
+    "Sebelum menikah dengan Nabi, Sayyidah Khadijah pernah menikah dengan Abi Halah, yang telah wafat.",
+    "Sayyidah Khadijah menjadi istri Rasulullah shallallahu alaihi wasallam selama 25 tahun, hingga beliau wafat."
+   ],
+   "questions": [
+    {
+     "question": "Kapan Nabi Muhammad shallallahu alaihi wasallam menikah dengan Sayyidah Khadijah?",
+     "choices": [
+      "Dua bulan setelah kembali dari perjalanan kedua ke Syam",
+      "Sebelum berangkat ke Syam",
+      "Sepuluh tahun setelah kembali dari Syam"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Berapa usia Sayyidah Khadijah ketika menikah dengan Nabi?",
+     "choices": [
+      "25 tahun",
+      "40 tahun",
+      "35 tahun"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Berapa usia Nabi Muhammad shallallahu alaihi wasallam ketika itu?",
+     "choices": [
+      "25 tahun",
+      "40 tahun",
+      "9 tahun"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Dengan siapa Sayyidah Khadijah menikah sebelum menikah dengan Nabi?",
+     "choices": [
+      "Abu Thalib",
+      "Maisarah",
+      "Abi Halah"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Berapa tahun Sayyidah Khadijah menjadi istri Rasulullah shallallahu alaihi wasallam?",
+     "choices": [
+      "10 tahun",
+      "25 tahun",
+      "2 tahun"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "title": "Keputusan Nabi tentang Peletakan Hajar Aswad",
+   "youtubeUrl": "https://youtube.com/shorts/L-LUa_XiHfY",
+   "summary": [
+    "Ketika Nabi berusia 35 tahun, kaum Quraisy meruntuhkan Ka'bah dan memperbarui bangunannya.",
+    "Nabi ikut membantu mengangkat batu bersama para pemuka Quraisy, dan pamannya Abbas bersama beliau.",
+    "Kaum Quraisy berselisih tentang siapa yang meletakkan Hajar Aswad, lalu sepakat orang pertama yang masuk Masjidil Haram yang berhak — ternyata Rasulullah, dan mereka berkata ridha kepada Al-Amin.",
+    "Nabi meletakkan Hajar Aswad di kain selendang, para pemuka mengangkat ujungnya bersama-sama, lalu Nabi meletakkannya dengan tangan beliau sendiri sehingga perselisihan hilang."
+   ],
+   "questions": [
+    {
+     "question": "Berapa usia Nabi ketika kaum Quraisy memperbarui bangunan Ka'bah?",
+     "choices": [
+      "25 tahun",
+      "35 tahun",
+      "40 tahun"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Apa yang dilakukan Nabi dalam pembangunan Ka'bah itu?",
+     "choices": [
+      "Ikut mengangkat batu bersama para pemuka Quraisy",
+      "Hanya menonton dari jauh",
+      "Pergi ke Syam"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Tentang apa kaum Quraisy berselisih?",
+     "choices": [
+      "Siapa yang meletakkan Hajar Aswad di tempatnya",
+      "Warna kain Ka'bah",
+      "Tinggi pintu Ka'bah"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Siapa orang pertama yang masuk Masjidil Haram?",
+     "choices": [
+      "Abu Thalib",
+      "Rasulullah shallallahu alaihi wasallam",
+      "Abbas"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Bagaimana Nabi memutuskan perselisihan itu?",
+     "choices": [
+      "Batu diletakkan di kain selendang, diangkat bersama, lalu Nabi meletakkannya dengan tangan beliau",
+      "Batu dibiarkan di tanah",
+      "Satu kabilah saja yang mengangkat batu"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "title": "Tumbuh Besar Nabi, Gelar Al-Amin",
+   "youtubeUrl": "https://www.youtube.com/shorts/Wtg6b3ANC28",
+   "summary": [
+    "Nabi ﷺ terkenal di antara kaumnya dengan sifat-sifat terpuji: jujur, amanah, sabar, pemalu, dan rendah hati, sehingga dijuluki Al-Amin, orang yang dapat dipercaya.",
+    "Kaum dan keluarga Nabi sangat mencintai dan sangat menghormati beliau.",
+    "Sejak kecil Allah memelihara Nabi dari perbuatan jahiliyah; beliau tidak pernah minum arak dan tidak pernah sujud kepada berhala.",
+    "Sebelum menjadi Nabi, Allah memuliakan beliau dengan mukjizat, di antaranya awan yang menaungi beliau dalam perjalanan kedua ke negeri Syam."
+   ],
+   "questions": [
+    {
+     "question": "Dengan apa Nabi ﷺ menjadi masyhur di antara kaumnya?",
+     "choices": [
+      "Sifat-sifat terpuji seperti jujur dan amanah",
+      "Kekayaan yang banyak",
+      "Pasukan yang besar"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Apa julukan yang diberikan kaumnya kepada Nabi?",
+     "choices": [
+      "Al-Amin, orang yang dapat dipercaya",
+      "As-Sadiq saja tanpa julukan lain",
+      "Pemimpin Quraisy"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Bagaimana perasaan kaum dan keluarga Nabi kepada beliau?",
+     "choices": [
+      "Sangat mencintai dan menghormati beliau",
+      "Biasa saja",
+      "Menjauhi beliau"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Apa yang tidak pernah dilakukan Nabi sejak kecil?",
+     "choices": [
+      "Minum arak dan sujud kepada berhala",
+      "Menggembala kambing",
+      "Pergi ke Syam"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Mukjizat apa yang Allah berikan sebelum kenabian dalam bab ini?",
+     "choices": [
+      "Awan menaungi beliau dalam perjalanan kedua ke Syam",
+      "Membelah laut",
+      "Api menjadi dingin"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
 }
