@@ -1,6 +1,6 @@
 {
- "version": 4,
- "updatedAt": "2026-12-22",
+ "version": 5,
+ "updatedAt": "2026-12-23",
  "episodes": [
   {
    "number": 1,
@@ -577,6 +577,64 @@
       "Awan menaungi beliau dalam perjalanan kedua ke Syam",
       "Membelah laut",
       "Api menjadi dingin"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "title": "Kehidupan Nabi Sebelum Menjadi Rasul — Berkhalwat di Gua Hira",
+   "youtubeUrl": "https://youtube.com/shorts/tZ_S8UROCsI",
+   "summary": [
+    "Ketika hampir berusia 40 tahun, Nabi ﷺ senang menjauh dari keramaian untuk beribadah.",
+    "Beliau memilih Gua Hira, sebuah gua di gunung di jalan Makkah, sebagai tempat berkhalwat.",
+    "Beliau membawa bekal; apabila habis, beliau kembali kepada Sayyidah Khadijah untuk mengambil bekal lagi.",
+    "Beliau beribadah menurut agama Nabi Ibrahim, dari sepuluh hari sampai sebulan."
+   ],
+   "questions": [
+    {
+     "question": "Kapan Nabi ﷺ mulai senang menyendiri untuk beribadah?",
+     "choices": [
+      "Ketika hampir berusia 40 tahun",
+      "Ketika berusia 25 tahun",
+      "Ketika berusia 35 tahun"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Di mana Nabi ﷺ berkhalwat?",
+     "choices": [
+      "Di Gua Hira",
+      "Di Gua Tsur",
+      "Di Masjidil Haram"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Dari mana Nabi ﷺ makan selama berkhalwat?",
+     "choices": [
+      "Membawa bekal, kembali kepada Sayyidah Khadijah bila habis",
+      "Diberi makanan oleh kaum Quraisy",
+      "Tidak makan sama sekali"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Menurut agama siapa Nabi ﷺ beribadah di Gua Hira?",
+     "choices": [
+      "Agama Nabi Ibrahim",
+      "Agama kaum Quraisy",
+      "Agama penduduk Syam"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Berapa lama masa ibadah Nabi ﷺ di Gua Hira?",
+     "choices": [
+      "Dari sepuluh hari sampai sebulan",
+      "Satu malam saja",
+      "Satu tahun penuh"
      ],
      "correctIndex": 0
     }
