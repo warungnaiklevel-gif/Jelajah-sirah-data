@@ -1,6 +1,6 @@
 {
- "version": 5,
- "updatedAt": "2026-12-23",
+ "version": 6,
+ "updatedAt": "2026-12-24",
  "episodes": [
   {
    "number": 1,
@@ -635,6 +635,64 @@
       "Dari sepuluh hari sampai sebulan",
       "Satu malam saja",
       "Satu tahun penuh"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "title": "Permulaan Turunnya Wahyu",
+   "youtubeUrl": "https://youtube.com/shorts/PYNQVfWn9BQ",
+   "summary": [
+    "Tatkala berusia 40 tahun, Nabi ﷺ diutus oleh Allah sebagai penyampai kabar gembira dan peringatan, pengajak kepada kebenaran, dan pelita yang menerangi.",
+    "Wahyu pertama kali dimulai dari mimpi yang benar, yang benar-benar terjadi ketika beliau bangun.",
+    "Malaikat Jibril turun kepada Nabi ﷺ ketika beliau sedang beribadah di Gua Hira.",
+    "Jibril mengajari beliau cara menunjukkan manusia ke jalan yang lurus dan menuntun mereka mengikuti agama yang benar."
+   ],
+   "questions": [
+    {
+     "question": "Kapan Rasulullah ﷺ diutus menjadi Nabi?",
+     "choices": [
+      "Ketika berusia 40 tahun",
+      "Ketika berusia 25 tahun",
+      "Ketika berusia 63 tahun"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Bagaimana permulaan turunnya wahyu?",
+     "choices": [
+      "Dimulai dari mimpi yang benar",
+      "Langsung berupa kitab yang tertulis",
+      "Lewat suara dari gunung"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Siapa yang turun kepada Nabi ﷺ membawa wahyu?",
+     "choices": [
+      "Malaikat Jibril",
+      "Malaikat Mikail",
+      "Malaikat Israfil"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Di mana Malaikat Jibril turun kepada Nabi ﷺ?",
+     "choices": [
+      "Di Gua Hira",
+      "Di Gua Tsur",
+      "Di rumah Sayyidah Khadijah"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Apa yang diajarkan Jibril kepada Nabi ﷺ?",
+     "choices": [
+      "Cara menunjukkan manusia ke jalan yang lurus",
+      "Cara berdagang ke negeri Syam",
+      "Cara membangun Ka'bah"
      ],
      "correctIndex": 0
     }
