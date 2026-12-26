@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updatedAt": "2026-12-25",
+  "version": 8,
+  "updatedAt": "2026-12-26",
   "episodes": [
     {
       "number": 1,
@@ -751,6 +751,64 @@
             "Perkara kecil",
             "Merebut tambang emas",
             "Perintah dari negeri seberang"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Dakwah dengan Sembunyi-Sembunyi",
+      "youtubeUrl": "https://youtube.com/shorts/iCJzgFBNLqM",
+      "summary": [
+        "Dakwah sembunyi-sembunyi dimulai setelah turun ayat \"Wahai orang yang berselimut, bangunlah lalu berilah peringatan\".",
+        "Yang pertama diajak adalah keluarga Nabi ﷺ dan kawan-kawan yang mempercayai kebenaran beliau.",
+        "Mereka diajak beribadah kepada Allah semata, berbelas kasih kepada sesama, bersatu, dan meninggalkan permusuhan.",
+        "Dakwah dimulai diam-diam karena khawatir manusia menyerang perkara yang belum pernah mereka ketahui dan dengar."
+      ],
+      "questions": [
+        {
+          "question": "Kapan dakwah sembunyi-sembunyi dimulai?",
+          "choices": [
+            "Setelah turun ayat \"Wahai orang yang berselimut\"",
+            "Setelah hijrah ke Madinah",
+            "Setelah Perang Badar"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Siapa yang pertama diajak Nabi ﷺ?",
+          "choices": [
+            "Keluarga dan kawan yang mempercayai beliau",
+            "Para raja negeri tetangga",
+            "Seluruh penduduk Makkah di pasar"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Kepada apa mereka diajak?",
+          "choices": [
+            "Beribadah kepada Allah semata",
+            "Menyembah patung bersama-sama",
+            "Berdagang ke negeri Syam"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Selain tauhid, mereka juga diajak untuk apa?",
+          "choices": [
+            "Berbelas kasih, bersatu, meninggalkan permusuhan",
+            "Berperang melawan suku lain",
+            "Mengumpulkan harta sebanyak-banyaknya"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Mengapa dakwah dimulai sembunyi-sembunyi?",
+          "choices": [
+            "Khawatir manusia menyerang perkara yang belum mereka kenal",
+            "Karena belum ada yang mau mendengar",
+            "Karena menunggu musim haji"
           ],
           "correctIndex": 0
         }
