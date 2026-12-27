@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "updatedAt": "2026-12-26",
+  "version": 9,
+  "updatedAt": "2026-12-27",
   "episodes": [
     {
       "number": 1,
@@ -809,6 +809,64 @@
             "Khawatir manusia menyerang perkara yang belum mereka kenal",
             "Karena belum ada yang mau mendengar",
             "Karena menunggu musim haji"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "title": "Orang-Orang yang Pertama Beriman",
+      "youtubeUrl": "https://youtube.com/shorts/s_v8okhkrKw",
+      "summary": [
+        "Perempuan pertama yang beriman ialah Siti Khadijah; beliau percaya karena tanda-tanda kenabian tampak sejak perjalanan Nabi ﷺ bersama Maisarah.",
+        "Laki-laki pertama yang beriman ialah Abu Bakar Ash-Shiddiq, sahabat terdekat Nabi ﷺ, lalu Zaid bin Haritsah yang dimerdekakan beliau.",
+        "Anak pertama yang beriman ialah Ali bin Abi Thalib, sepupu Rasulullah ﷺ.",
+        "Abu Bakar mengajak orang-orang yang dicintainya; di antara yang beriman ialah Utsman bin Affan dan Zubair bin Awwam."
+      ],
+      "questions": [
+        {
+          "question": "Siapa perempuan pertama yang beriman kepada Nabi ﷺ?",
+          "choices": [
+            "Siti Khadijah",
+            "Siti Aisyah",
+            "Siti Fatimah"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Mengapa Siti Khadijah percaya penuh kepada Nabi ﷺ?",
+          "choices": [
+            "Tanda kenabian tampak sejak perjalanan bersama Maisarah",
+            "Karena diberi hadiah besar",
+            "Karena mendengar dari para raja"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Siapa laki-laki pertama yang beriman?",
+          "choices": [
+            "Abu Bakar Ash-Shiddiq",
+            "Umar bin Khaththab",
+            "Hamzah bin Abdul Muththalib"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Siapa anak pertama yang beriman?",
+          "choices": [
+            "Ali bin Abi Thalib",
+            "Zaid bin Haritsah",
+            "Zubair bin Awwam"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Apa yang dilakukan Abu Bakar setelah beriman?",
+          "choices": [
+            "Mengajak orang-orang yang dicintainya, di antaranya Utsman dan Zubair",
+            "Berhijrah ke Madinah",
+            "Berdagang ke negeri Syam"
           ],
           "correctIndex": 0
         }
