@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "updatedAt": "2026-12-29",
+  "version": 12,
+  "updatedAt": "2026-12-30",
   "episodes": [
     {
       "number": 1,
@@ -983,6 +983,64 @@
             "Demi Allah, kami akan menjaganya selama kami masih ada",
             "Kami tidak ikut campur",
             "Silakan tangkap dia"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "title": "Kebencian Kaum Quraisy kepada Nabi ﷺ",
+      "youtubeUrl": "https://youtube.com/shorts/VH7yCQkw76E",
+      "summary": [
+        "Cinta kaum Quraisy kepada Nabi ﷺ berubah menjadi kebencian; kedekatan berubah jauh, kejujuran beliau dianggap dusta, amal beliau diejek.",
+        "Itu terjadi sejak beliau mengajak menyembah Allah semata dan mencela tuhan-tuhan mereka.",
+        "Kaum Quraisy mendatangi Abu Thalib, meminta beliau melarang Nabi ﷺ.",
+        "Abu Thalib menolak dengan baik; Nabi ﷺ tetap menyiarkan agama dan meninggikan kalimat kebenaran."
+      ],
+      "questions": [
+        {
+          "question": "Bagaimana sikap kaum Quraisy kepada Nabi ﷺ setelah beliau diutus?",
+          "choices": [
+            "Cinta mereka berubah menjadi kebencian",
+            "Cinta mereka makin bertambah",
+            "Mereka langsung beriman semua"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Sejak kapan kebencian itu muncul?",
+          "choices": [
+            "Sejak Nabi ﷺ mengajak menyembah Allah semata",
+            "Sejak Nabi ﷺ masih kecil",
+            "Sejak Nabi ﷺ hijrah ke Madinah"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Kepada siapa kaum Quraisy mengadu?",
+          "choices": [
+            "Abu Thalib, paman Nabi ﷺ",
+            "Abu Lahab",
+            "Raja Najasyi"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Apa permintaan kaum Quraisy kepada Abu Thalib?",
+          "choices": [
+            "Melarang Nabi ﷺ mencela tuhan mereka",
+            "Mengajak Nabi ﷺ berdagang ke Syam",
+            "Meminta Nabi ﷺ menjadi raja"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Bagaimana jawaban Abu Thalib?",
+          "choices": [
+            "Menolak permintaan itu dengan baik",
+            "Langsung menyerahkan Nabi ﷺ",
+            "Meminta waktu setahun"
           ],
           "correctIndex": 0
         }
