@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "updatedAt": "2026-12-30",
+  "version": 13,
+  "updatedAt": "2026-12-31",
   "episodes": [
     {
       "number": 1,
@@ -1041,6 +1041,64 @@
             "Menolak permintaan itu dengan baik",
             "Langsung menyerahkan Nabi ﷺ",
             "Meminta waktu setahun"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "title": "Kedatangan Quraisy yang Kedua Kali kepada Abu Thalib",
+      "youtubeUrl": "https://youtube.com/shorts/LyPsTdoKF50",
+      "summary": [
+        "Kaum Quraisy datang kedua kalinya kepada Abu Thalib karena Nabi ﷺ tetap berdakwah dan pamannya tetap membela beliau.",
+        "Mereka meminta Abu Thalib mencegah Nabi ﷺ, atau mengizinkan mereka yang mencegahnya.",
+        "Nabi ﷺ menolak berhenti: beliau tidak akan meninggalkan urusan ini hingga Allah memenangkannya, atau beliau binasa karenanya.",
+        "Abu Thalib berjanji tidak akan menyerahkan Nabi ﷺ selama-lamanya."
+      ],
+      "questions": [
+        {
+          "question": "Mengapa kaum Quraisy pergi kedua kalinya kepada Abu Thalib?",
+          "choices": [
+            "Karena Nabi ﷺ tetap berdakwah dan pamannya tetap membela beliau",
+            "Karena mereka ingin berdagang ke Syam",
+            "Karena mereka ingin masuk Islam"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Apa yang dikatakan kaum Quraisy kepada Abu Thalib?",
+          "choices": [
+            "Cegah keponakanmu, atau izinkan kami yang mencegahnya",
+            "Kami akan membela keponakanmu",
+            "Kami meminta waktu setahun"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Apa yang diminta Abu Thalib kepada Nabi ﷺ?",
+          "choices": [
+            "Berhenti berdakwah karena khawatir gangguan Quraisy",
+            "Pergi berdagang ke Syam",
+            "Pindah ke Madinah"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Bagaimana jawaban Nabi ﷺ?",
+          "choices": [
+            "Tidak akan meninggalkan urusan ini hingga Allah memenangkannya, atau beliau binasa karenanya",
+            "Beliau setuju berhenti berdakwah",
+            "Beliau meminta harta dan kedudukan"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Bagaimana jawaban Abu Thalib setelah itu?",
+          "choices": [
+            "Ia tidak akan menyerahkan Nabi ﷺ selama-lamanya",
+            "Ia menyerahkan Nabi ﷺ kepada Quraisy",
+            "Ia meminta Nabi ﷺ pergi dari Makkah"
           ],
           "correctIndex": 0
         }
