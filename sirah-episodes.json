@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updatedAt": "2026-12-31",
+  "version": 14,
+  "updatedAt": "2027-01-01",
   "episodes": [
     {
       "number": 1,
@@ -1099,6 +1099,64 @@
             "Ia tidak akan menyerahkan Nabi ﷺ selama-lamanya",
             "Ia menyerahkan Nabi ﷺ kepada Quraisy",
             "Ia meminta Nabi ﷺ pergi dari Makkah"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Kedatangan Kaum Quraisy yang Ketiga Kalinya kepada Abu Thalib",
+      "youtubeUrl": "https://youtube.com/shorts/rcOPQ4vNJK0",
+      "summary": [
+        "Kaum Quraisy datang ketiga kalinya karena Abu Thalib tidak mau mencegah keponakannya berdakwah.",
+        "Mereka membawa Umarah bin Walid dan menawarkan tukar anak: ambil pemuda ini sebagai anakmu, serahkan keponakanmu untuk kami bunuh.",
+        "Abu Thalib menolak: alangkah buruk permintaan itu — anak mereka dididik, anaknya diserahkan untuk dibunuh.",
+        "Mereka kembali dengan tangan hampa; Nabi ﷺ tetap menyiarkan Islam dan pamannya selalu membela beliau."
+      ],
+      "questions": [
+        {
+          "question": "Mengapa kaum Quraisy datang ketiga kalinya kepada Abu Thalib?",
+          "choices": [
+            "Karena Abu Thalib tidak mau mencegah keponakannya berdakwah",
+            "Karena mereka ingin berdagang ke Syam",
+            "Karena mereka ingin masuk Islam"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Siapa yang dibawa kaum Quraisy pada kedatangan ketiga ini?",
+          "choices": [
+            "Umarah bin Walid",
+            "Abu Jahal",
+            "Hamzah bin Abdul Muthalib"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Apa yang dikatakan kaum Quraisy kepada Abu Thalib?",
+          "choices": [
+            "Ambil pemuda ini sebagai anakmu, serahkan keponakanmu untuk kami bunuh",
+            "Kami akan membela keponakanmu",
+            "Kami meminta waktu setahun"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Bagaimana jawaban Abu Thalib?",
+          "choices": [
+            "Alangkah buruk permintaan kalian, ia menolak tukar anak itu",
+            "Ia menerima tawaran tukar anak",
+            "Ia meminta harta dan kedudukan"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Bagaimana akhir kedatangan ketiga ini?",
+          "choices": [
+            "Mereka kembali dengan tangan hampa, Nabi ﷺ tetap berdakwah",
+            "Nabi ﷺ berhenti berdakwah",
+            "Abu Thalib menyerahkan Nabi ﷺ kepada Quraisy"
           ],
           "correctIndex": 0
         }
