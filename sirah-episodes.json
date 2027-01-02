@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "updatedAt": "2027-01-01",
+  "version": 15,
+  "updatedAt": "2027-01-02",
   "episodes": [
     {
       "number": 1,
@@ -1157,6 +1157,64 @@
             "Mereka kembali dengan tangan hampa, Nabi ﷺ tetap berdakwah",
             "Nabi ﷺ berhenti berdakwah",
             "Abu Thalib menyerahkan Nabi ﷺ kepada Quraisy"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "title": "Gangguan Kaum Quraisy kepada Nabi ﷺ",
+      "youtubeUrl": "https://youtube.com/shorts/VtjpQz2Btp0",
+      "summary": [
+        "Quraisy mulai mengganggu dan mengejek Nabi ﷺ, terutama saat beliau pergi shalat, karena beliau tetap berdakwah dan pamannya membela beliau.",
+        "Nabi ﷺ menghadapi mereka dengan tenang, sabar, lemah-lembut, dan suka memaafkan.",
+        "Yang paling keras mengganggu: Abu Jahal, Abu Lahab, Uqbah bin Abi Mu'aith, dan Al-Walid bin Mughirah.",
+        "Setelah hijrah, Allah membalas para pengejek itu; sebagian terbunuh, sebagian binasa karena penyakit."
+      ],
+      "questions": [
+        {
+          "question": "Apa yang dilakukan kaum Quraisy setelah melihat Nabi ﷺ tetap berdakwah dan pamannya membela beliau?",
+          "choices": [
+            "Mengganggu dan mengejek beliau, terutama saat beliau pergi shalat",
+            "Berhenti mengganggu beliau selamanya",
+            "Meminta beliau memimpin Makkah"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Bagaimana Nabi ﷺ menghadapi gangguan mereka?",
+          "choices": [
+            "Dengan tenang, sabar, lemah-lembut, dan suka memaafkan",
+            "Dengan membalas ejekan yang sama",
+            "Dengan berhenti berdakwah"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Siapa saja yang paling keras mengganggu Nabi ﷺ?",
+          "choices": [
+            "Abu Jahal, Abu Lahab, Uqbah bin Abi Mu'aith, dan Al-Walid bin Mughirah",
+            "Abu Thalib dan Hamzah",
+            "Bilal dan Ammar bin Yasir"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Kapan Quraisy terutama mengganggu Nabi ﷺ?",
+          "choices": [
+            "Ketika beliau pergi shalat",
+            "Ketika beliau berdagang ke Syam",
+            "Ketika beliau tidur di rumah"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "question": "Bagaimana akhir para pengejek itu?",
+          "choices": [
+            "Setelah hijrah Allah membalas mereka; sebagian terbunuh, sebagian binasa karena penyakit",
+            "Mereka semua masuk Islam sebelum hijrah",
+            "Mereka berhenti mengejek karena diberi harta"
           ],
           "correctIndex": 0
         }
